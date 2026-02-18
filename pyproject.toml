@@ -1,0 +1,26 @@
+[tool.poetry]
+name = "wifite3"
+version = "3.0.0"
+description = "Next generation of wifite"
+authors = ["Jules"]
+readme = "README.md"
+packages = [{include = "wifite3", from = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+typer = {extras = ["all"], version = "^0.15"}
+rich = "^13.9"
+pydantic = "^2.10"
+structlog = "^25.1"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0"
+pytest-asyncio = "^0.23"
+pytest-mock = "^3.12"
+mypy = "^1.8"
+ruff = "^0.2"
+black = "^24.2"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
